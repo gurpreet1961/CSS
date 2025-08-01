@@ -1,0 +1,61 @@
+main {
+	position: relative;
+	width: 400px;
+	height: 400px;
+	overflow: hidden;
+	border-radius: 7px;
+	background-color: #8f45ad;
+}
+section {
+	position: absolute;
+	width: 100px;
+	height: 130px;
+	top: 135px;
+	left: 150px;
+	background: #fff;
+	border-radius: 100% 100% 80% 80%;
+	animation: fall 3s ease-in-out both infinite;
+	animation: name duration timing-function delay iteration-count direction
+		fill-mode;
+}
+@keyframes fall {
+	0% {
+		transform: translateY(-400px);
+	}
+	20% {
+		transform: translateY(30px) scaleY(0.8);
+	}
+	25% {
+		transform: translateY(-15px);
+	}
+	30% {
+		transform: translateY(0px);
+	}
+	40% {
+		transform: translateY(0px);
+	}
+	45% {
+		transform: rotate(-8deg);
+	}
+	50% {
+		transform: rotate(8deg);
+	}
+	55% {
+		transform: rotate(-6deg);
+	}
+	60% {
+		transform: rotate(6deg);
+	}
+	65% {
+		transform: rotate(-4deg);
+	}
+	70% {
+		transform: translateY(0px);
+	}
+	80% {
+		transform: translateY(-30px);
+	}
+	100% {
+		transform: translateY(400px);
+	}
+}

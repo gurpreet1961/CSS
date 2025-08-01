@@ -1,0 +1,382 @@
+.box {
+	width: 400px;
+	height: 400px;
+	background-color: #16a078;
+	border-radius: 10px;
+	overflow: hidden;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.flower {
+	position: relative;
+	animation: flower 7s ease infinite;
+	cursor: pointer;
+}
+.flower .leaf {
+	width: 100px;
+	height: 100px;
+	background-color: #fff;
+	opacity: 1;
+	border-radius: 2px 100px;
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform-origin: 0 0;
+}
+.flower .leaf.leaf1 {
+	animation: l1 7s ease infinite;
+}
+.flower .leaf.leaf2 {
+	animation: l2 7s ease infinite;
+}
+.flower .leaf.leaf3 {
+	animation: l3 7s ease infinite;
+}
+.flower .leaf.leaf4 {
+	animation: l4 7s ease infinite;
+}
+.flower .leaf.leaf5 {
+	animation: l5 7s ease infinite;
+}
+.flower .leaf.leaf6 {
+	animation: l6 7s ease infinite;
+}
+.flower .leaf.leaf7 {
+	animation: l7 7s ease infinite;
+}
+.flower .leaf.leaf8 {
+	animation: l8 7s ease infinite;
+}
+.flower .leaf.leaf9 {
+	animation: l9 7s ease infinite;
+}
+.flower .leaf.leaf10 {
+	animation: l10 7s ease infinite;
+}
+.flower .leaf.leaf11 {
+	animation: l11 7s ease infinite;
+}
+.flower .leaf.leaf12 {
+	animation: l12 7s ease infinite;
+}
+.flower .leaf.leaf13 {
+	animation: l13 7s ease infinite;
+}
+.flower .leaf.leaf14 {
+	animation: l14 7s ease infinite;
+}
+.flower .leaf.leaf15 {
+	animation: l15 7s ease infinite;
+}
+.flower .leaf.leaf16 {
+	animation: l16 7s ease infinite;
+}
+.flower .core {
+	width: 60px;
+	height: 60px;
+	border-radius: 50%;
+	background-color: #f1c40f;
+	position: relative;
+	z-index: 2;
+	transform: scale(0);
+	animation: core 7s ease-in-out infinite;
+}
+.flower:hover .leaf {
+	background-color: rgba(255, 255, 255, 0.4);
+	transition: all 0.7s;
+}
+.flower:hover .core {
+	opacity: 0.7;
+	transition: all 0.7s;
+}
+
+@keyframes l1 {
+	0%,
+	100% {
+		transform: rotate(22.5deg) scale(0.2);
+		opacity: 1;
+	}
+	10% {
+		transform: rotate(22.5deg) scale(1);
+		opacity: 0.8;
+	}
+	60%,
+	75% {
+		transform: rotate(22.5deg) scale(1);
+		opacity: 0.8;
+	}
+}
+@keyframes l2 {
+	0%,
+	100% {
+		transform: rotate(45deg) scale(0.2);
+		opacity: 1;
+	}
+	15% {
+		transform: rotate(45deg) scale(1);
+		opacity: 0.8;
+	}
+	60%,
+	75% {
+		transform: rotate(45deg) scale(1);
+		opacity: 0.8;
+	}
+}
+@keyframes l3 {
+	0%,
+	100% {
+		transform: rotate(67.5deg) scale(0.2);
+		opacity: 1;
+	}
+	20% {
+		transform: rotate(67.5deg) scale(1);
+		opacity: 0.8;
+	}
+	60%,
+	75% {
+		transform: rotate(67.5deg) scale(1);
+		opacity: 0.8;
+	}
+}
+@keyframes l4 {
+	0%,
+	100% {
+		transform: rotate(90deg) scale(0.2);
+		opacity: 1;
+	}
+	25% {
+		transform: rotate(90deg) scale(1);
+		opacity: 0.8;
+	}
+	60%,
+	75% {
+		transform: rotate(90deg) scale(1);
+		opacity: 0.8;
+	}
+}
+@keyframes l5 {
+	0%,
+	100% {
+		transform: rotate(112.5deg) scale(0.2);
+		opacity: 1;
+	}
+	30% {
+		transform: rotate(112.5deg) scale(1);
+		opacity: 0.8;
+	}
+	60%,
+	75% {
+		transform: rotate(112.5deg) scale(1);
+		opacity: 0.8;
+	}
+}
+@keyframes l6 {
+	0%,
+	100% {
+		transform: rotate(135deg) scale(0.2);
+		opacity: 1;
+	}
+	35% {
+		transform: rotate(135deg) scale(1);
+		opacity: 0.8;
+	}
+	60%,
+	75% {
+		transform: rotate(135deg) scale(1);
+		opacity: 0.8;
+	}
+}
+@keyframes l7 {
+	0%,
+	100% {
+		transform: rotate(157.5deg) scale(0.2);
+		opacity: 1;
+	}
+	40% {
+		transform: rotate(157.5deg) scale(1);
+		opacity: 0.8;
+	}
+	60%,
+	75% {
+		transform: rotate(157.5deg) scale(1);
+		opacity: 0.8;
+	}
+}
+@keyframes l8 {
+	0%,
+	100% {
+		transform: rotate(180deg) scale(0.2);
+		opacity: 1;
+	}
+	45% {
+		transform: rotate(180deg) scale(1);
+		opacity: 0.8;
+	}
+	60%,
+	75% {
+		transform: rotate(180deg) scale(1);
+		opacity: 0.8;
+	}
+}
+@keyframes l9 {
+	0%,
+	100% {
+		transform: rotate(202.5deg) scale(0.2);
+		opacity: 1;
+	}
+	50% {
+		transform: rotate(202.5deg) scale(1);
+		opacity: 0.8;
+	}
+	60%,
+	75% {
+		transform: rotate(202.5deg) scale(1);
+		opacity: 0.8;
+	}
+}
+@keyframes l10 {
+	0%,
+	100% {
+		transform: rotate(225deg) scale(0.2);
+		opacity: 1;
+	}
+	55% {
+		transform: rotate(225deg) scale(1);
+		opacity: 0.8;
+	}
+	60%,
+	75% {
+		transform: rotate(225deg) scale(1);
+		opacity: 0.8;
+	}
+}
+@keyframes l11 {
+	0%,
+	100% {
+		transform: rotate(247.5deg) scale(0.2);
+		opacity: 1;
+	}
+	55% {
+		transform: rotate(247.5deg) scale(1);
+		opacity: 0.8;
+	}
+	60%,
+	75% {
+		transform: rotate(247.5deg) scale(1);
+		opacity: 0.8;
+	}
+}
+@keyframes l12 {
+	0%,
+	100% {
+		transform: rotate(270deg) scale(0.2);
+		opacity: 1;
+	}
+	55% {
+		transform: rotate(270deg) scale(1);
+		opacity: 0.8;
+	}
+	60%,
+	75% {
+		transform: rotate(270deg) scale(1);
+		opacity: 0.8;
+	}
+}
+@keyframes l13 {
+	0%,
+	100% {
+		transform: rotate(292.5deg) scale(0.2);
+		opacity: 1;
+	}
+	55% {
+		transform: rotate(292.5deg) scale(1);
+		opacity: 0.8;
+	}
+	60%,
+	75% {
+		transform: rotate(292.5deg) scale(1);
+		opacity: 0.8;
+	}
+}
+@keyframes l14 {
+	0%,
+	100% {
+		transform: rotate(315deg) scale(0.2);
+		opacity: 1;
+	}
+	55% {
+		transform: rotate(315deg) scale(1);
+		opacity: 0.8;
+	}
+	60%,
+	75% {
+		transform: rotate(315deg) scale(1);
+		opacity: 0.8;
+	}
+}
+@keyframes l15 {
+	0%,
+	100% {
+		transform: rotate(337.5deg) scale(0.2);
+		opacity: 1;
+	}
+	55% {
+		transform: rotate(337.5deg) scale(1);
+		opacity: 0.8;
+	}
+	60%,
+	75% {
+		transform: rotate(337.5deg) scale(1);
+		opacity: 0.8;
+	}
+}
+@keyframes l16 {
+	0%,
+	100% {
+		transform: rotate(360deg) scale(0.2);
+		opacity: 1;
+	}
+	55% {
+		transform: rotate(360deg) scale(1);
+		opacity: 0.8;
+	}
+	60%,
+	75% {
+		transform: rotate(360deg) scale(1);
+		opacity: 0.8;
+	}
+}
+@keyframes core {
+	12% {
+		transform: scale(0);
+	}
+	20% {
+		transform: scale(1.1);
+	}
+	25% {
+		transform: scale(0.95);
+	}
+	30%,
+	55% {
+		transform: scale(1);
+	}
+	57.9% {
+		transform: scale(1.1);
+	}
+	70% {
+		transform: scale(0);
+	}
+}
+@keyframes flower {
+	0% {
+		transform: rotate(0);
+	}
+	60% {
+		transform: rotate(180deg);
+	}
+	100% {
+		transform: rotate(360deg);
+	}
+}

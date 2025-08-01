@@ -1,0 +1,47 @@
+.box {
+	width: 300px;
+	height: 300px;
+	background-color: skyblue;
+	position: relative;
+	overflow: hidden;
+}
+
+.sun {
+	width: 50px;
+	height: 50px;
+	border-radius: 100%;
+	background-color: orange;
+	position: absolute;
+	top: 25px;
+	left: 25px;
+}
+
+.cloud {
+	width: 100px;
+	height: 25px;
+	background-color: white;
+	position: absolute;
+
+	animation-name: cloudMove;
+	animation-duration: 30s;
+}
+.c1 {
+	top: 50%;
+	left: 50%;
+}
+.c2 {
+	top: 20%;
+	left: 40%;
+}
+.c3 {
+	top: 30%;
+	left: 20%;
+}
+@keyframes cloudMove {
+	0% {
+		transform: translateX(0px);
+	}
+	100% {
+		transform: translateX(-500px);
+	}
+}
